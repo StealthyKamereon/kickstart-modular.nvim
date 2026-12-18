@@ -5,3 +5,4 @@ vim.pack.add { {
   src = gh 'chrisgrieser/nvim-lsp-endhints',
   event = 'LspAttach',
 } }
+require("lsp-endhints").setup()
